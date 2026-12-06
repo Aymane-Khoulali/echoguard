@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# EchoGuard - Restricted competition data
+/data/
+/outputs/
+*.npy
+*.npz
+*.zip
+*.parquet
+*.pkl
+*.joblib
+
+# macOS
+.DS_Store
+
+# Local configuration
+.env
+.env.*
