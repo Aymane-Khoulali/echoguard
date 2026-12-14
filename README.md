@@ -60,6 +60,8 @@ The archived final notebook previously ran from the official raw data and reprod
 
 The organizer supplied the recordings for hackathon use. Request access through Deep.Lab if you need the data. EchoGuard is a research prototype for recorded activity classification. Clinical deployment and continuous monitoring are outside the evaluated scope.
 
-Developed individually by [Aymane Khoulali](https://github.com/Aymane-Khoulali) for **Track 3 — Radar sans contact : activités quotidiennes et chutes**. Thanks to the Deep.Lab ReHAct organizers and academic partners for the challenge.
+Developed individually by [Aymane Khoulali](https://github.com/Aymane-Khoulali) for **Track 3 — Radar sans contact : activités quotidiennes et chutes**.
+
+Université Paris 8 organized Deep.Lab ReHAct 2026 with academic partners Université Paris-Saclay, Université Sorbonne Paris Nord, Université du Québec à Chicoutimi (UQAC), and Université Internationale de Rabat (UIR).
 
 [Deep.Lab leaderboards](https://deeplab.ai-univ-paris8.fr/leaderboards) · [Deep.Lab ReHAct Track 3](https://deeplab.ai-univ-paris8.fr/competitions/rehact-track-3-radar-sans-contact-activites-quotidiennes-et-chutes-mx9i6v6h) · [Author on LinkedIn](https://www.linkedin.com/in/aymanekhoulali)
