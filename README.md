@@ -1,5 +1,7 @@
 # EchoGuard
 
+![EchoGuard cover for Deep.Lab ReHAct Track 3, Contactless Radar: Daily Activities and Falls](docs/assets/echoguard-cover.png)
+
 > Protection without intrusion.
 
 **Explainable Radar-Based Human Activity Recognition & Fall Detection**
